@@ -1,4 +1,4 @@
-//Escribe un programa que pida dos números y escriba en la pantalla cuál es el mayor.
+//Escribe un programa que pida dos números y escriba en la pantalla cuál es el mayor
 
 let num1 = parseInt(prompt("Ingresa el primer número:"));
 // se verifica si lo que se ingresará el usuario sera válido , sino muestra error
